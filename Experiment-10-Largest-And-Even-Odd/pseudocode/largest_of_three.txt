@@ -1,0 +1,16 @@
+LARGEST OF THREE NUMBERS
+BEGIN
+    INPUT a  ("Enter first number")
+    INPUT b  ("Enter second number")
+    INPUT c  ("Enter third number")
+    IF a >= b and a >= c THEN
+        SET largest <- a
+    ELSE
+        IF b >= c THEN
+            SET largest <- b
+        ELSE
+            SET largest <- c
+        END IF
+    END IF
+    OUTPUT "Largest = " + largest
+END

@@ -1,0 +1,9 @@
+EVEN OR ODD
+BEGIN
+    INPUT num  ("Enter a number")
+    IF num mod 2 = 0 THEN
+        OUTPUT num + " is Even"
+    ELSE
+        OUTPUT num + " is Odd"
+    END IF
+END

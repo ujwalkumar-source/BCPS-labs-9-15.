@@ -1,0 +1,17 @@
+PALINDROME NUMBER
+BEGIN
+    INPUT num  ("Enter a number")
+    SET n <- num
+    SET rev <- 0
+    LOOP
+        EXIT LOOP WHEN n <= 0
+        SET digit <- n mod 10
+        SET rev <- rev * 10 + digit
+        SET n <- floor(n / 10)
+    END LOOP
+    IF rev = num THEN
+        OUTPUT num + " is a Palindrome"
+    ELSE
+        OUTPUT num + " is not a Palindrome"
+    END IF
+END

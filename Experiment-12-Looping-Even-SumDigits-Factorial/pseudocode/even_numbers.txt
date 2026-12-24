@@ -1,0 +1,13 @@
+EVEN NUMBERS IN A RANGE
+BEGIN
+    INPUT low  ("Enter lower limit")
+    INPUT high  ("Enter upper limit")
+    IF low mod 2 != 0 THEN
+        SET low <- low + 1
+    END IF
+    LOOP
+        EXIT LOOP WHEN low > high
+        OUTPUT low
+        SET low <- low + 2
+    END LOOP
+END

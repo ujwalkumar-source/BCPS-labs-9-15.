@@ -1,0 +1,16 @@
+FACTORIAL OF A NUMBER
+BEGIN
+    INPUT num  ("Enter a number")
+    IF num < 0 THEN
+        OUTPUT "Factorial is not defined"
+    ELSE
+        SET fact <- 1
+        SET i <- 1
+        LOOP
+            EXIT LOOP WHEN i > num
+            SET fact <- fact * i
+            SET i <- i + 1
+        END LOOP
+        OUTPUT "Factorial = " + fact
+    END IF
+END

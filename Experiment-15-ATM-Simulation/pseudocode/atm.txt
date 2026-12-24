@@ -1,0 +1,39 @@
+ATM SIMULATION
+BEGIN
+    SET balance <- 10000
+    LOOP
+        OUTPUT "1.Balance 2.Withdraw 3.Deposit 4.Exit"
+        INPUT choice  ("Enter your choice")
+        EXIT LOOP WHEN choice = 4
+        IF choice = 1 THEN
+            OUTPUT "Balance = " + balance
+        ELSE
+            IF choice = 2 THEN
+                INPUT amount  ("Enter amount to withdraw")
+                IF amount <= 0 THEN
+                    OUTPUT "Invalid amount"
+                ELSE
+                    IF amount > balance THEN
+                        OUTPUT "Insufficient balance"
+                    ELSE
+                        SET balance <- balance - amount
+                        OUTPUT "Collect cash. Balance = " + balance
+                    END IF
+                END IF
+            ELSE
+                IF choice = 3 THEN
+                    INPUT amount  ("Enter amount to deposit")
+                    IF amount <= 0 THEN
+                        OUTPUT "Invalid amount"
+                    ELSE
+                        SET balance <- balance + amount
+                        OUTPUT "Deposited. Balance = " + balance
+                    END IF
+                ELSE
+                    OUTPUT "Invalid choice"
+                END IF
+            END IF
+        END IF
+    END LOOP
+    OUTPUT "Thank you. Final balance = " + balance
+END

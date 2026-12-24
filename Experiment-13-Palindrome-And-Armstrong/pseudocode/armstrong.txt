@@ -1,0 +1,24 @@
+ARMSTRONG NUMBER
+BEGIN
+    INPUT num  ("Enter a number")
+    SET n <- num
+    SET count <- 0
+    LOOP
+        EXIT LOOP WHEN n <= 0
+        SET count <- count + 1
+        SET n <- floor(n / 10)
+    END LOOP
+    SET n <- num
+    SET total <- 0
+    LOOP
+        EXIT LOOP WHEN n <= 0
+        SET digit <- n mod 10
+        SET total <- total + digit ^ count
+        SET n <- floor(n / 10)
+    END LOOP
+    IF total = num THEN
+        OUTPUT num + " is an Armstrong number"
+    ELSE
+        OUTPUT num + " is not an Armstrong number"
+    END IF
+END

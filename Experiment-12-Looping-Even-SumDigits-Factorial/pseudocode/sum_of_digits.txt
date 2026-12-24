@@ -1,0 +1,13 @@
+SUM OF DIGITS
+BEGIN
+    INPUT num  ("Enter a number")
+    SET n <- abs(num)
+    SET total <- 0
+    LOOP
+        EXIT LOOP WHEN n <= 0
+        SET digit <- n mod 10
+        SET total <- total + digit
+        SET n <- floor(n / 10)
+    END LOOP
+    OUTPUT "Sum of digits = " + total
+END

@@ -1,0 +1,7 @@
+AREA OF A RECTANGLE
+BEGIN
+    INPUT len_side  ("Enter length")
+    INPUT wid_side  ("Enter breadth")
+    SET area <- len_side * wid_side
+    OUTPUT "Area of rectangle = " + area
+END

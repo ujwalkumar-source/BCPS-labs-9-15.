@@ -1,0 +1,16 @@
+REVERSE OF A NUMBER
+BEGIN
+    INPUT num  ("Enter a number")
+    SET n <- abs(num)
+    SET rev <- 0
+    LOOP
+        EXIT LOOP WHEN n <= 0
+        SET digit <- n mod 10
+        SET rev <- rev * 10 + digit
+        SET n <- floor(n / 10)
+    END LOOP
+    IF num < 0 THEN
+        SET rev <- 0 - rev
+    END IF
+    OUTPUT "Reverse = " + rev
+END

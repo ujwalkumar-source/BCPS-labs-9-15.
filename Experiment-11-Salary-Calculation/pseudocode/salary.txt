@@ -1,0 +1,12 @@
+SALARY WITH ALLOWANCES
+BEGIN
+    INPUT basic  ("Enter basic salary")
+    SET hra <- 0.20 * basic
+    SET da <- 0.50 * basic
+    SET ta <- 1600
+    SET gross <- basic + hra + da + ta
+    OUTPUT "HRA = " + hra
+    OUTPUT "DA = " + da
+    OUTPUT "TA = " + ta
+    OUTPUT "Gross salary = " + gross
+END

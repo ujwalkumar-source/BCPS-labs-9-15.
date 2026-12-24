@@ -1,0 +1,7 @@
+AREA OF A TRIANGLE
+BEGIN
+    INPUT base_side  ("Enter base")
+    INPUT height  ("Enter height")
+    SET area <- 0.5 * base_side * height
+    OUTPUT "Area of triangle = " + area
+END

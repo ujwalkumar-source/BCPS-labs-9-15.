@@ -1,0 +1,15 @@
+FIBONACCI SERIES
+BEGIN
+    INPUT terms  ("Enter number of terms")
+    SET a <- 0
+    SET b <- 1
+    SET i <- 1
+    LOOP
+        EXIT LOOP WHEN i > terms
+        OUTPUT a
+        SET c <- a + b
+        SET a <- b
+        SET b <- c
+        SET i <- i + 1
+    END LOOP
+END

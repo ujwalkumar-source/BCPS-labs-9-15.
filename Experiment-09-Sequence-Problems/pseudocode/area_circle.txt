@@ -1,0 +1,6 @@
+AREA OF A CIRCLE
+BEGIN
+    INPUT radius  ("Enter radius")
+    SET area <- pi * radius * radius
+    OUTPUT "Area of circle = " + area
+END

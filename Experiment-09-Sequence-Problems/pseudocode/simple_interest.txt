@@ -1,0 +1,8 @@
+SIMPLE INTEREST
+BEGIN
+    INPUT principal  ("Enter principal")
+    INPUT rate  ("Enter rate of interest")
+    INPUT years  ("Enter time in years")
+    SET interest <- (principal * rate * years) / 100
+    OUTPUT "Simple interest = " + interest
+END
